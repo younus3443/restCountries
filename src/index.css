@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+* {
+    font-family: "Nunito Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+   
+}
+.dark body{
+    @apply bg-[#202c37] text-white;
+}
+
+.dark .element {
+  @apply bg-[#2b3945] text-white;
+}
+
+.element {
+  @apply bg-[#fafafa] text-black;
+}
